@@ -1,0 +1,52 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm quad_tb.clk quad_tb.count quad_tb.quadA quad_tb.quadB quad_tb.reset
+Created probe 1
+ncsim> run
+t=0 clk=0 quadA=0 quadB=0 count=0
+t=10000 clk=1 quadA=0 quadB=0 count=0
+t=20000 clk=0 quadA=0 quadB=0 count=0
+t=30000 clk=1 quadA=0 quadB=0 count=0
+t=40000 clk=0 quadA=0 quadB=0 count=0
+t=45000 clk=0 quadA=1 quadB=0 count=0
+t=50000 clk=1 quadA=1 quadB=0 count=1
+t=60000 clk=0 quadA=1 quadB=0 count=1
+t=65000 clk=0 quadA=1 quadB=1 count=1
+t=70000 clk=1 quadA=1 quadB=1 count=2
+t=80000 clk=0 quadA=1 quadB=1 count=2
+t=85000 clk=0 quadA=0 quadB=1 count=2
+t=90000 clk=1 quadA=0 quadB=1 count=3
+t=100000 clk=0 quadA=0 quadB=1 count=3
+t=105000 clk=0 quadA=0 quadB=0 count=3
+t=110000 clk=1 quadA=0 quadB=0 count=4
+t=120000 clk=0 quadA=0 quadB=0 count=4
+t=125000 clk=0 quadA=1 quadB=0 count=4
+t=130000 clk=1 quadA=1 quadB=0 count=5
+t=140000 clk=0 quadA=1 quadB=0 count=5
+t=145000 clk=0 quadA=1 quadB=1 count=5
+t=150000 clk=1 quadA=1 quadB=1 count=6
+t=160000 clk=0 quadA=1 quadB=1 count=6
+t=165000 clk=0 quadA=0 quadB=1 count=6
+t=170000 clk=1 quadA=0 quadB=1 count=7
+t=180000 clk=0 quadA=0 quadB=1 count=7
+t=185000 clk=0 quadA=0 quadB=0 count=7
+t=190000 clk=1 quadA=0 quadB=0 count=8
+t=200000 clk=0 quadA=0 quadB=0 count=8
+t=210000 clk=1 quadA=0 quadB=0 count=8
+t=220000 clk=0 quadA=0 quadB=0 count=8
+t=230000 clk=1 quadA=0 quadB=0 count=8
+t=240000 clk=0 quadA=0 quadB=0 count=8
+t=250000 clk=1 quadA=0 quadB=0 count=8
+Simulation complete via $finish(1) at time 255 NS + 0
+./decodertb.v:33     #50 $finish;
+ncsim> ^C
+ncsim> exit
+...Regained control from SimVision
+-------------------------------------
+ncsim: Memory Usage - 38.6M program + 164.3M data = 202.9M total (206.5M Peak)
+ncsim: CPU Usage - 0.5s system + 0.3s user = 0.9s total (51.7s, 1.7% cpu)
